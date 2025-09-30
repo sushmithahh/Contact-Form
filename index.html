@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p class="small">This demo uses client-side JavaScript validation (no server call).</p>
+
+    <!-- Success or error messages will appear here -->
+    <div id="formMessage" aria-live="polite"></div>
+
+    <!-- Contact form -->
+    <form id="contactForm" novalidate>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" />
+        <div id="nameError" class="error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" />
+        <div id="emailError" class="error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message (min 10 chars)"></textarea>
+        <div id="messageError" class="error"></div>
+      </div>
+
+      <div class="controls">
+        <button id="submitBtn" class="btn" type="submit">Send Message</button>
+        <button id="resetBtn" type="button" class="btn btn-alt">Reset</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,94 @@
+/* Simple, accessible styling */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: #f6f9fc;
+  padding: 32px;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(11, 22, 39, 0.06);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+}
+
+.small {
+  color: #475569;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dbe7f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.06);
+  border-color: #2563eb;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.success {
+  color: #064e3b;
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-alt {
+  background: #eef2ff;
+  color: #0b1220;
+}
